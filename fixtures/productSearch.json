@@ -1,0 +1,27 @@
+[
+  {
+    "search": "Notebook",
+    "page": 1,
+    "limit": 5
+  },
+  {
+    "search": "Smartphone",
+    "page": 1,
+    "limit": 5
+  },
+  {
+    "search": "Headphone",
+    "page": 1,
+    "limit": 5
+  },
+  {
+    "search": "Gaming",
+    "page": 1,
+    "limit": 5
+  },
+  {
+    "search": "Monitor",
+    "page": 1,
+    "limit": 5
+  }
+]
