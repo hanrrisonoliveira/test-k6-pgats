@@ -1,0 +1,8 @@
+[
+  { "status": "PENDING" },
+  { "status": "PAID" },
+  { "status": "PROCESSING" },
+  { "status": "SHIPPED" },
+  { "status": "DELIVERED" },
+  { "status": "CANCELLED" }
+]
